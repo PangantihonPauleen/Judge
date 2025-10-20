@@ -1,0 +1,56 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+<title>Contest Scoring</title>
+</head>
+<body>
+
+<h2>Contest Output</h2>
+
+<h3>Contestant 1</h3>
+Gown: <input id="g1"><br>
+Production: <input id="p1"><br>
+Talent: <input id="t1"><br><br>
+
+<h3>Contestant 2</h3>
+Gown: <input id="g2"><br>
+Production: <input id="p2"><br>
+Talent: <input id="t2"><br><br>
+
+<h3>Contestant 3</h3>
+Gown: <input id="g3"><br>
+Production: <input id="p3"><br>
+Talent: <input id="t3"><br><br>
+
+<button onclick="checkScore()">Show Result</button>
+
+<p id="out1"></p>
+<p id="out2"></p>
+<p id="out3"></p>
+
+<script>
+function checkScore(){
+  var gown1 = Number(document.getElementById("g1").value)
+  var prod1 = Number(document.getElementById("p1").value)
+  var tal1 = Number(document.getElementById("t1").value)
+
+  var gown2 = Number(document.getElementById("g2").value)
+  var prod2 = Number(document.getElementById("p2").value)
+  var tal2 = Number(document.getElementById("t2").value)
+
+  var gown3 = Number(document.getElementById("g3").value)
+  var prod3 = Number(document.getElementById("p3").value)
+  var tal3 = Number(document.getElementById("t3").value)
+
+  var total1 = (gown1 * 0.5) + (prod1 * 0.2) + (tal1 * 0.3)
+  var total2 = (gown2 * 0.5) + (prod2 * 0.2) + (tal2 * 0.3)
+  var total3 = (gown3 * 0.5) + (prod3 * 0.2) + (tal3 * 0.3)
+
+  document.getElementById("out1").innerHTML = "Contestant 1 Score: " + total1
+  document.getElementById("out2").innerHTML = "Contestant 2 Score: " + total2
+  document.getElementById("out3").innerHTML = "Contestant 3 Score: " + total3
+}
+</script>
+
+</body>
+</html>
